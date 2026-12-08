@@ -1,0 +1,11 @@
+compileall exit code: 0
+unittest exit code: 0
+
+test_ageing_flags_overdue_only ... ok
+test_currency_totals_never_mix_currency ... ok
+test_inventory_exceptions ... ok
+test_explicit_mapping_controls_pnl_signs ... ok
+
+Ran 4 tests successfully.
+
+End-to-end source download / full dataset processing has not been executed in this environment.
