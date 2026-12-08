@@ -1,0 +1,15 @@
+Total AR Outstanding = SUM(AR_Invoices[outstanding])
+Overdue AR =
+CALCULATE([Total AR Outstanding], AR_Invoices[due_date] < TODAY(), AR_Invoices[outstanding] > 0)
+Total AP Outstanding = SUM(AP_Invoices[outstanding])
+Overdue AP =
+CALCULATE([Total AP Outstanding], AP_Invoices[due_date] < TODAY(), AP_Invoices[outstanding] > 0)
+Inventory Value = SUM(Inventory[inventory_value])
+Items Below Reorder =
+CALCULATE(COUNTROWS(Inventory), Inventory[below_reorder_point] = TRUE())
+Zero Stock Items =
+CALCULATE(COUNTROWS(Inventory), Inventory[zero_stock] = TRUE())
+Net Cash Flow = SUM(Cash_Positions[net_cash_flow])
+Cash Closing Balance = SUM(Cash_Positions[closing_balance])
+AR Invoice Count = DISTINCTCOUNT(AR_Invoices[invoice_id])
+AP Invoice Count = DISTINCTCOUNT(AP_Invoices[invoice_id])
